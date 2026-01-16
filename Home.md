@@ -14,8 +14,13 @@ This is the official documentation for the AI Behavior Toolkit Helper add-on.
 
 Below is an example of my typical use of the Ai Behavior Toolkit. I click on an actor, scroll & click on the component, then scroll to find the behavior category I want to edit.
 
-As soon as I end the play session, the Details panel resets and I have to do all those steps again just to make another change. T
+| Issue | Example |
+|------|---------|
+| As soon as the play session ends, the **Details** panel resets, requiring all setup steps to be repeated for any further changes. | <p align="center"><img src="https://github.com/user-attachments/assets/2a2cf76f-83a1-47fc-a553-1303505e5826"></p> |
 
-![GIF 1-16-2026 10-47-34 AM](https://github.com/user-attachments/assets/2a2cf76f-83a1-47fc-a553-1303505e5826)
 
-This asset solves that issue by keeping variables
+| Solution | Example |
+|----------|---------|
+| This asset resolves the issue by preserving variable visibility between play sessions. | <p align="center"><img src="https://github.com/user-attachments/assets/92e44b59-e368-4774-89e4-e5dece85a0b0"></p> |
+
+
