@@ -10,7 +10,7 @@ This is the official documentation for the AI Behavior Toolkit Helper add-on.
 
 ### Why Buy This?
 
-Below is an example of 1 problem this asset solves during my typical use of the Ai Behavior Toolkit. I click on an actor, scroll & click on the component, then scroll to find the behavior category I want to edit.
+Below is an example of 1 problem this asset solves during my typical use of the Ai Behavior Toolkit. I click on an actor, scroll & click on the component, then scroll to find the behavior category I want to edit. When I play, then end, the details panel is reset, losing where I was editing.
 
 | Issue | Example |
 |------|---------|
